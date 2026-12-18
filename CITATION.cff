@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this guide, please cite it as below. Se você usar este guia, cite conforme abaixo."
+type: dataset
+title: "multilingual-seo-geo-guide: SEO and Generative Engine Optimization (GEO) guide for multilingual and multi-regional websites"
+abstract: "Guide to SEO and GEO for multilingual and multi-regional websites: URL structure for home, pages and blog, hreflang, canonical, x-default, translation, AI search, migration and measurement, with official sources, 16 cases and studies classified by type of evidence, the URL structure of 14 well known sites and code examples. In English, Brazilian Portuguese and Spanish. By Lucas Ferraz."
+version: 1.0.0
+date-released: 2026-12-18
+authors:
+  - family-names: Ferraz
+    given-names: Lucas
+    orcid: "https://orcid.org/0009-0004-1265-7226"
+    website: "https://lucasferraz.com"
+license: CC-BY-4.0
+repository-code: "https://github.com/LucasFerrazSEO/multilingual-seo-geo-guide"
+url: "https://lucasferraz.com"
+keywords:
+  - multilingual-seo
+  - international-seo
+  - hreflang
+  - x-default
+  - canonical
+  - localization
+  - seo
+  - generative-engine-optimization
+  - geo
+  - seo-internacional

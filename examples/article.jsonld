@@ -1,0 +1,14 @@
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "@id": "https://example.com/us/marketing/what-is-seo/#article",
+  "url": "https://example.com/us/marketing/what-is-seo/",
+  "headline": "What is SEO",
+  "inLanguage": "en-US",
+  "translationOfWork": {
+    "@type": "BlogPosting",
+    "@id": "https://example.com/marketing/o-que-e-seo/#article",
+    "inLanguage": "pt-BR"
+  },
+  "publisher": { "@type": "Organization", "@id": "https://example.com/#organization", "name": "Example" }
+}

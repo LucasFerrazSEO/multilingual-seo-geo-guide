@@ -1,0 +1,17 @@
+{"checked":"2026-12-18","note":"Read from the live HTML, from Brazil. Convenience sample of well known sites.",
+"sites":[
+["Wise","subfolder","/","/us/","/br/","/gb/blog/","/br/blog/","yes"],
+["Shopify","subfolder","/","/","/br","/blog","/br/blog","yes"],
+["Notion","subfolder","/","/","/pt","/blog","/pt/blog","yes"],
+["Ahrefs","subfolder","/","/","/pt","/blog/","/pt/blog/","yes"],
+["Deel","subfolder","/","/","/pt/","/blog/","/pt/blog/","yes"],
+["Hostinger","subfolder","/","/","/br","/tutorials/","/br/tutoriais/","yes"],
+["Slack","subfolder","/","/","/intl/pt-br","/blog","/intl/pt-br/blog","yes"],
+["Canva","subfolder","/","/","/pt_br/","/learn/","/pt_br/aprenda/","yes"],
+["Stripe","subfolder","/","/","/br","","","yes"],
+["Cloudflare","subfolder","/","/","/pt-br/","","","yes"],
+["Apple","subfolder","/","/","/br/","","","no"],
+["HubSpot","subdomain and ccTLD","www.hubspot.com","www.hubspot.com","br.hubspot.com","blog.hubspot.com","br.hubspot.com/blog","yes"],
+["Semrush","subdomain","www.semrush.com","www.semrush.com","pt.semrush.com","www.semrush.com/blog/","pt.semrush.com/blog/","no"],
+["Airbnb","ccTLD","www.airbnb.com","www.airbnb.com","www.airbnb.com.br","","","no"]
+]}

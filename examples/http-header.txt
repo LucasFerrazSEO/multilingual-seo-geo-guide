@@ -1,0 +1,5 @@
+# For files without <head>, such as PDF. One Link header per response, sent by every version.
+HTTP/1.1 200 OK
+Content-Type: application/pdf
+Content-Language: pt-BR
+Link: <https://example.com/guia.pdf>; rel="alternate"; hreflang="pt-BR", <https://example.com/us/guide.pdf>; rel="alternate"; hreflang="en-US", <https://example.com/es/guia.pdf>; rel="alternate"; hreflang="es"
