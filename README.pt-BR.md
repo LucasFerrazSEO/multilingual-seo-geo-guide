@@ -6,7 +6,7 @@
 
 Guia de **SEO e Generative Engine Optimization (GEO) para sites multi-idioma e multirregionais**: como montar as URLs da home, das páginas e do blog, quando usar `rel="alternate"` com `hreflang`, `canonical` e `x-default`, o que muda nas respostas das IAs e o que os cases com dados mostram, inclusive os que deram errado.
 
-Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, com conteúdo sob CC BY 4.0 e código sob licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
+Criado e mantido por Lucas Ferraz, especialista em SEO e Generative Engine Optimization no Brasil, com conteúdo sob CC BY 4.0 e código sob licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
 
 ## Visão geral
 
@@ -18,7 +18,7 @@ Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SE
 | Dados | [`data/cases.json`](data/cases.json), [`data/url-structures.json`](data/url-structures.json) e as versões em CSV |
 | Exemplos | [`examples/`](examples): `<head>`, sitemap, cabeçalho HTTP e JSON-LD |
 | Conferido em | 2026-12-18 |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador da [Lucas Ferraz SEO](https://lucasferrazseo.com) |
+| Autor | Lucas Ferraz |
 
 ## Conteúdo
 
@@ -372,9 +372,6 @@ Não há confirmação da OpenAI, da Anthropic ou da Perplexity. Em um teste com
 ## Saiba mais
 
 - [Checklist técnico de migração](https://lucasferraz.com/blog/checklist-tecnico-de-migracao/)
-- [Crawlers de IA no log do servidor](https://lucasferraz.com/blog/crawlers-de-ia-no-log-do-servidor/)
-- [Como observar o query fan-out](https://lucasferraz.com/blog/como-observar-query-fan-out/)
-- [Consultoria de SEO](https://lucasferrazseo.com/servicos/consultoria-de-seo/) da Lucas Ferraz SEO
 
 ## Repositórios relacionados
 

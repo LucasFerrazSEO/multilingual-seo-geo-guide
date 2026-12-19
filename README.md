@@ -6,7 +6,7 @@
 
 A guide to **SEO and Generative Engine Optimization (GEO) for multilingual and multi-regional websites**: how to build the URLs of the home, pages and blog, when to use `rel="alternate"` with `hreflang`, `canonical` and `x-default`, what changes in AI answers, and what case studies with data show, including the ones that went wrong.
 
-Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, with content under CC BY 4.0 and code under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
+Created and maintained by Lucas Ferraz, SEO and Generative Engine Optimization specialist in Brazil, with content under CC BY 4.0 and code under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
 
 ## At a glance
 
@@ -18,7 +18,7 @@ Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Gener
 | Data | [`data/cases.json`](data/cases.json), [`data/url-structures.json`](data/url-structures.json) and CSV versions |
 | Examples | [`examples/`](examples): `<head>`, sitemap, HTTP header and JSON-LD |
 | Checked on | 2026-12-18 |
-| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), founder of [Lucas Ferraz SEO](https://lucasferrazseo.com) |
+| Author | Lucas Ferraz |
 
 ## Contents
 
@@ -371,12 +371,9 @@ There is no confirmation from OpenAI, Anthropic or Perplexity. In a test with fe
 
 ## Learn more
 
-These pages are written in Brazilian Portuguese.
+This page is written in Brazilian Portuguese.
 
 - [Technical migration checklist](https://lucasferraz.com/blog/checklist-tecnico-de-migracao/)
-- [AI crawlers in the server log](https://lucasferraz.com/blog/crawlers-de-ia-no-log-do-servidor/)
-- [How to observe query fan-out](https://lucasferraz.com/blog/como-observar-query-fan-out/)
-- [SEO consulting](https://lucasferrazseo.com/servicos/consultoria-de-seo/) by Lucas Ferraz SEO
 
 ## Related repositories
 

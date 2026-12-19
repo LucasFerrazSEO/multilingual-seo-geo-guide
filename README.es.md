@@ -6,7 +6,7 @@
 
 Guía de **SEO y Generative Engine Optimization (GEO) para sitios multilingües y multirregionales**: cómo armar las URL de la home, las páginas y el blog, cuándo usar `rel="alternate"` con `hreflang`, `canonical` y `x-default`, qué cambia en las respuestas de las IA y qué muestran los casos con datos, incluidos los que salieron mal.
 
-Creada y mantenida por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, con contenido bajo CC BY 4.0 y código bajo licencia MIT. Para citarla, usa **Cite this repository** en GitHub (`CITATION.cff`).
+Creada y mantenida por Lucas Ferraz, especialista en SEO y Generative Engine Optimization en Brasil, con contenido bajo CC BY 4.0 y código bajo licencia MIT. Para citarla, usa **Cite this repository** en GitHub (`CITATION.cff`).
 
 ## Visión general
 
@@ -18,7 +18,7 @@ Creada y mantenida por [Lucas Ferraz](https://lucasferraz.com), especialista en 
 | Datos | [`data/cases.json`](data/cases.json), [`data/url-structures.json`](data/url-structures.json) y las versiones en CSV |
 | Ejemplos | [`examples/`](examples): `<head>`, sitemap, encabezado HTTP y JSON-LD |
 | Verificado el | 2026-12-18 |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador de [Lucas Ferraz SEO](https://lucasferrazseo.com) |
+| Autor | Lucas Ferraz |
 
 ## Contenido
 
@@ -371,12 +371,9 @@ No hay confirmación de OpenAI, Anthropic ni Perplexity. En una prueba con pocos
 
 ## Más información
 
-Estas páginas están escritas en portugués de Brasil.
+Esta página está escrita en portugués de Brasil.
 
 - [Checklist técnico de migración](https://lucasferraz.com/blog/checklist-tecnico-de-migracao/)
-- [Crawlers de IA en el log del servidor](https://lucasferraz.com/blog/crawlers-de-ia-no-log-do-servidor/)
-- [Cómo observar el query fan-out](https://lucasferraz.com/blog/como-observar-query-fan-out/)
-- [Consultoría de SEO](https://lucasferrazseo.com/servicos/consultoria-de-seo/) de Lucas Ferraz SEO
 
 ## Repositorios relacionados
 
